@@ -1,0 +1,22 @@
+*{
+     background-color:aquamarine;
+}
+.game{
+   margin-top: 150px;
+   margin-left: 290px;
+}
+#one{
+    color:deeppink;
+    font-size: 70px;
+    font-weight: bolder;
+   
+}
+#two{
+    font-size: 50px;
+    font-weight: bolder;
+    color:rgb(106, 1, 106);
+}
+#p {
+    margin-left: 230px;
+    font-size: 25px;
+}

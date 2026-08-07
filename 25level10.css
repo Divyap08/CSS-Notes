@@ -1,0 +1,8 @@
+/* Event listener part 10. 5*/
+
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(209, 175, 233);
+    border: 1px solid black;
+}
