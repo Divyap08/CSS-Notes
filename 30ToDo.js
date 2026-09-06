@@ -5,8 +5,8 @@
 // let ul = document.querySelector("ul");
 
 // btn.addEventListener("click", function() {
-//     console.log(inp.value);       //when btn clicked input value will print in console
-//     inp.value = "";    //after enter data will reset
+//     console.log(inp.value);              //when btn clicked input value will print in console
+//     inp.value = "";                      //after enter data will reset
 // });
 
 //2nd try
@@ -16,13 +16,13 @@
 // let ul = document.querySelector("ul");
 
 // btn.addEventListener("click", function() {
-//   let item = document.createElement("li");
+//   let item = document.createElement("li");              // for print list in browser        
 //   item.innerText = inp.value;
 //   ul.appendChild(item);
 //   inp.value = ""; 
 // });
 
-//3rd try
+//3rd try  -> add delete button for all task
 
 // let inp = document.querySelector("input");
 // let btn = document.querySelector("button");
@@ -44,7 +44,9 @@
 // });
 
 
-// //yeh new task prr apply nahi ho raha so 
+ 
+//  --> For delete item    (yeh new item/task prr apply nahi ho raha so)
+
 // let btnDels =  document.querySelectorAll(".delete");
 // for(btnDel of btnDels) {
 
@@ -81,8 +83,11 @@ btn.addEventListener("click", function() {
   inp.value = ""; 
 });
 
+
+// for applying delete funtionality to  new items
+
 ul.addEventListener("click", function(event){
-    if (event.target.nodeName = "BUTTON") {
+    if (event.target.nodeName == "BUTTON") {
     
     let listItem = event.target.parentElement;
     listItem.remove();
